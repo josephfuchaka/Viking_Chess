@@ -1,0 +1,17 @@
+# Build outputs
+obj/
+bin/viking_chess.exe
+bin/libopenh264-7.dll
+bin/swresample-7.dll
+bin/swscale-10.dll
+installer/viking_chess_setup.exe
+
+# Large media files / recordings
+recordings/
+bin/recordings/
+
+# IDE and log files
+viking_chess.depend
+viking_chess.layout
+*.log
+build_error.txt

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="viking_chess" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/viking_chess" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-std=c++17" />
+					<Add option="-DSQLITE_HAS_CODEC" />
+					<Add option="-DCEGUI_STATIC" />
+					<Add directory="D:/PROJECTS/FFMPEG/dist/include" />
+					<Add directory="D:/raylib-6.0/build/ucrt64-static/include" />
+					<Add directory="C:/msys64/ucrt64/include/sqlcipher" />
+					<Add directory="D:/PROJECTS/GRAPHICS/cegui-0.8.7/cegui/include" />
+					<Add directory="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/cegui/include" />
+					<Add directory="C:/msys64/ucrt64/include/freetype2" />
+				</Compiler>
+				<Linker>
+					<Add directory="D:/PROJECTS/FFMPEG/dist/lib" />
+					<Add directory="D:/raylib-6.0/build/ucrt64-static/lib" />
+					<Add directory="C:/msys64/ucrt64/lib" />
+					<Add library="raylib" />
+					<Add option="-Wl,--start-group" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUIBase-0_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUIOpenGLRenderer-0_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUICoreWindowRendererSet_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUIExpatParser_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUITGAImageCodec_Static.a" />
+					<Add option="-Wl,--end-group" />
+					<Add library="epoxy" />
+					<Add library="freetype" />
+					<Add library="expat" />
+					<Add library="bz2" />
+					<Add library="png16" />
+					<Add library="brotlidec" />
+					<Add library="brotlicommon" />
+					<Add library="harfbuzz" />
+					<Add library="graphite2" />
+					<Add library="dwrite" />
+					<Add library="ole32" />
+					<Add library="uuid" />
+					<Add library="rpcrt4" />
+					<Add library="sqlcipher" />
+					<Add library="crypto" />
+					<Add library="z" />
+					<Add library="ws2_32" />
+					<Add library="crypt32" />
+					<Add library="advapi32" />
+					<Add library="opengl32" />
+					<Add library="gdi32" />
+					<Add library="winmm" />
+					<Add library="user32" />
+					<Add library="comdlg32" />
+					<Add library="avcodec" />
+					<Add library="avformat" />
+					<Add library="avutil" />
+					<Add library="swscale" />
+					<Add library="swresample" />
+					<Add option="-mwindows" />
+					<Add library="pthread" />
+					<Add option="-static-libgcc" />
+					<Add option="-static-libstdc++" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/viking_chess" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-std=c++17" />
+					<Add option="-DSQLITE_HAS_CODEC" />
+					<Add option="-DCEGUI_STATIC" />
+					<Add directory="D:/PROJECTS/FFMPEG/dist/include" />
+					<Add directory="D:/raylib-6.0/build/ucrt64-static/include" />
+					<Add directory="C:/msys64/ucrt64/include/sqlcipher" />
+					<Add directory="D:/PROJECTS/GRAPHICS/cegui-0.8.7/cegui/include" />
+					<Add directory="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/cegui/include" />
+					<Add directory="C:/msys64/ucrt64/include/freetype2" />
+				</Compiler>
+				<Linker>
+					<Add directory="D:/PROJECTS/FFMPEG/dist/lib" />
+					<Add directory="D:/raylib-6.0/build/ucrt64-static/lib" />
+					<Add directory="C:/msys64/ucrt64/lib" />
+					<Add library="raylib" />
+					<Add option="-Wl,--start-group" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUIBase-0_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUIOpenGLRenderer-0_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUICoreWindowRendererSet_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUIExpatParser_Static.a" />
+					<Add option="D:/PROJECTS/GRAPHICS/cegui-0.8.7/build/ucrt64-static-opengl3/lib/libCEGUITGAImageCodec_Static.a" />
+					<Add option="-Wl,--end-group" />
+					<Add library="epoxy" />
+					<Add library="freetype" />
+					<Add library="expat" />
+					<Add library="bz2" />
+					<Add library="png16" />
+					<Add library="brotlidec" />
+					<Add library="brotlicommon" />
+					<Add library="harfbuzz" />
+					<Add library="graphite2" />
+					<Add library="dwrite" />
+					<Add library="ole32" />
+					<Add library="uuid" />
+					<Add library="rpcrt4" />
+					<Add library="sqlcipher" />
+					<Add library="crypto" />
+					<Add library="z" />
+					<Add library="ws2_32" />
+					<Add library="crypt32" />
+					<Add library="advapi32" />
+					<Add library="opengl32" />
+					<Add library="gdi32" />
+					<Add library="winmm" />
+					<Add library="user32" />
+					<Add library="comdlg32" />
+					<Add library="avcodec" />
+					<Add library="avformat" />
+					<Add library="avutil" />
+					<Add library="swscale" />
+					<Add library="swresample" />
+					<Add option="-mwindows" />
+					<Add library="pthread" />
+					<Add option="-static-libgcc" />
+					<Add option="-static-libstdc++" />
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="cegui_app.cpp" />
+		<Unit filename="cegui_app.hpp" />
+		<Unit filename="database.cpp" />
+		<Unit filename="database.hpp" />
+		<Unit filename="game_types.cpp" />
+		<Unit filename="game_types.hpp" />
+		<Unit filename="main.cpp" />
+		<Unit filename="paths.cpp" />
+		<Unit filename="paths.hpp" />
+		<Unit filename="system_log.cpp" />
+		<Unit filename="system_log.hpp" />
+		<Unit filename="video_recorder.cpp" />
+		<Unit filename="video_recorder.hpp" />
+		<Unit filename="win_dialog.cpp" />
+		<Unit filename="win_dialog.hpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
